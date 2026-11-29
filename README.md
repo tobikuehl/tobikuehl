@@ -8,7 +8,7 @@
 + **Linux-Ökosystem (seit 2002):**  
   Langjährige Erfahrung von Ubuntu über Arch Linux-Derivate bis **openSUSE Slowroll** (aktueller Fokus: wartungsarme Rolling-Release-Umgebungen, PipeWire-Audio-Routing, SystemD und lokales GPU/Unified-Memory-Tuning).
 + **Mobile Security & Automatisierung:**  
-  Vom Flashen früher **CyanogenMod**-Builds und **Magisk**-Setups bis hin zum produktiven Einsatz von **GrapheneOS**. Einsatz von **Termux** und Python zur automatisierten Steuerung von Mess-Apps.
+  Vom Flashen (erster Androide: Sony Ericsson Xperia X10 mini pro, später frühe **CyanogenMod**-Builds) und **Magisk**-Setups bis hin zum produktiven Einsatz von **GrapheneOS**. Einsatz von **Termux** und Python zur automatisierten Steuerung von Mess-Apps.
 + **Daten- & KI-Pipelines:**  
   Automatisierte Extraktion, Bereinigung und statistische Auswertung klinischer Messdaten (Python, Pandas, SciPy) sowie Orchestrierung lokaler Audio- und Sprachmodelle (`lemonade-server`, `Faster-Whisper`, `llama.cpp`) auf Consumer-Hardware.
 + **Self-Hosting:**  
