@@ -22,7 +22,7 @@
 + **[`irt-analysis-pipeline`](https://github.com/tobikuehl/irt-analysis-pipeline)**  
   Termux- und Python-Pipeline zur Steuerung einer Infrarot-Thermografie-Kamera sowie zur Extraktion und statistischen Auswertung von > 1100 Seiten Reports (> 4400 Messpunkte) im Rahmen meiner Masterarbeit ([DRKS00040377](https://www.drks.de/search/de/trial/DRKS00040377/details)).
 + **[`dotfiles-and-server`](https://github.com/tobikuehl/dotfiles-and-server)**  
-  Bereinigte Docker-Compose-Setups, System-Konfigurationen und Automatisierungs-Notizen aus meinem Self-Hosting-Alltag.
+  Skripte, System-Konfigurationen und Automatisierungs-Notizen aus meinem Self-Hosting-Alltag.
 
 ---
 
