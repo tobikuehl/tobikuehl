@@ -21,8 +21,7 @@
   openSUSE Slowroll, Arch-Derivate, Docker-Orchestrierung und lokales GPU/Unified-Memory-Tuning.
 + **Mobile Security & Automatisierung:**  
   GrapheneOS im Produktiveinsatz, Termux-Automatisierung & Android-Low-Level-Setups. Erster Androide mit Custom ROM: *Sony Ericsson Xperia X10 mini pro*.
-* **Daten & Web:**  
-  Python (Pandas, SciPy), Flat-File-CMS (Grav CMS) & moderne Web-Standards.
+* **Daten & Web:** Python (Pandas, SciPy), Flat-File-CMS (Grav CMS) & moderne Web-Standards.
 
 ---
 
