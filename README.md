@@ -10,7 +10,7 @@
   - **[ambient-bridge](https://github.com/tobikuehl/ambient-bridge):** PWA & mDNS-Bridge zur sicheren Übertragung geprüfter KI-Entwürfe in Praxissoftwares (z. B. Lemniscus).
   - **[gebueh-cli](https://github.com/tobikuehl/gebueh-cli):** Schlankes, local-first CLI-Werkzeug für GebüH-Liquidationen und Honorarrechnungen unter Linux (PDF/DOCX-Export, GiroCode-Integration & Plausibilitätsprüfung).
 + **🔬 Wissenschaft & System-Automatisierung:**
-  - **[`irt-analysis-pipeline`](https://github.com/tobikuehl/irt-analysis-pipeline):** Android-/Termux-Steuerung einer Infrarot-Thermografie-Kamera sowie eine Python-Pipeline zur Datenextraktion und Auswertung (> 1100 Report-Seiten (> 5500 Datenpunkte) im Rahmen meiner registrierten Masterarbeit ([DRKS00040377](https://www.drks.de/search/de/trial/DRKS00040377/details)).
+  - **[`irt-analysis-pipeline`](https://github.com/tobikuehl/irt-analysis-pipeline):** Android-/Termux-Steuerung einer Infrarot-Thermografie-Kamera sowie eine Python-Pipeline zur Datenextraktion und Auswertung (> 1100 Report-Seiten, > 5500 Datenpunkte) im Rahmen meiner registrierten Masterarbeit ([DRKS00040377](https://www.drks.de/search/de/trial/DRKS00040377/details)).
   - **[`dotfiles-and-server`](https://github.com/tobikuehl/dotfiles-and-server):** Automatisierung, Server-Helper & Android-/Heimdall-Skripte aus meinem Alltag.
 + **Weitere:** [`kaese2`](https://github.com/tobikuehl/kaese2) (ein Grav2-Child-Theme zu Quark2 - und ein Beispiel für ein schlechtes Wortspiel).
 
